@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "SUPER-1.20190531.tar.gz",
+      "gost12": "e96201428aeac39161a5c88c4e2fe7bf48df87eadd12f4e1500c21b0ef3c1ffd",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "SUPER-1.20190531.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/C/CH/CHROMATIC/SUPER-1.20190531.tar.gz",
+      "sha256": "685d1ee76e7f0e9006942923bf7df8b11c107132992917593dcf7397d417d39a",
+      "size": 14909,
+      "token": "https://cpan.metacpan.org/authors/id/C/CH/CHROMATIC/SUPER-1.20190531.tar.gz",
+      "wanted": "SUPER-1.20190531.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-SUPER",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.20190531-1",
+    "name": "perl-SUPER",
+    "release": "1",
+    "version": "1.20190531"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-SUPER.spec",
+    "gost12": "dbf5b920e7ff43840e861c31f9825fb2c79e8ee118fb8cca92167fe8a2c666b2",
+    "preprocessed_sha256": "f8be1b967bf7907786238b9455533092b97772059d1c44013161a2eca1a8e723",
+    "sha256": "5318efc33b81a92deebf9d9662dddbc582945b8d94497966e3bab01e0b168171"
+  }
+}

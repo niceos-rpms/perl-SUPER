@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/SUPER"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-SUPER",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-SUPER"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.20190531-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5318efc33b81a92deebf9d9662dddbc582945b8d94497966e3bab01e0b168171"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f56eb3cd872f1c4157bb18d5effd1656360a6a2b6ebe5a0f5a8a819427f14f04"
+        }
+      ],
+      "purl": "pkg:rpm/perl-SUPER@1.20190531-1",
+      "type": "library",
+      "version": "1.20190531-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "685d1ee76e7f0e9006942923bf7df8b11c107132992917593dcf7397d417d39a"
+        }
+      ],
+      "name": "SUPER-1.20190531.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/C/CH/CHROMATIC/SUPER-1.20190531.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "SUPER-1.20190531.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/SUPER"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-SUPER",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-SUPER"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.20190531-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5318efc33b81a92deebf9d9662dddbc582945b8d94497966e3bab01e0b168171"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f56eb3cd872f1c4157bb18d5effd1656360a6a2b6ebe5a0f5a8a819427f14f04"
+        }
+      ],
+      "purl": "pkg:rpm/perl-SUPER@1.20190531-1",
+      "type": "library",
+      "version": "1.20190531-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

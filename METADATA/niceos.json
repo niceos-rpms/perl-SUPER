@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-super:perl-super:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(Scalar::Util) >= 1.20",
+      "perl(Sub::Identify) >= 0.03"
+    ],
+    "Requires": [
+      "perl(Scalar::Util) >= 1.20",
+      "perl(Sub::Identify) >= 0.03"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-SUPER@1.20190531-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f56eb3cd872f1c4157bb18d5effd1656360a6a2b6ebe5a0f5a8a819427f14f04",
+  "metadata_format": 2,
+  "package_dir": "perl-SUPER",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-SUPER.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "SUPER-1.20190531.tar.gz",
+        "gost12": "e96201428aeac39161a5c88c4e2fe7bf48df87eadd12f4e1500c21b0ef3c1ffd",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "SUPER-1.20190531.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/C/CH/CHROMATIC/SUPER-1.20190531.tar.gz",
+        "sha256": "685d1ee76e7f0e9006942923bf7df8b11c107132992917593dcf7397d417d39a",
+        "size": 14909,
+        "token": "https://cpan.metacpan.org/authors/id/C/CH/CHROMATIC/SUPER-1.20190531.tar.gz",
+        "wanted": "SUPER-1.20190531.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.20190531-1",
+    "gost12": "dbf5b920e7ff43840e861c31f9825fb2c79e8ee118fb8cca92167fe8a2c666b2",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-SUPER",
+    "preprocessed_sha256": "f8be1b967bf7907786238b9455533092b97772059d1c44013161a2eca1a8e723",
+    "release": "1",
+    "sha256": "5318efc33b81a92deebf9d9662dddbc582945b8d94497966e3bab01e0b168171",
+    "summary": "Sane superclass method dispatcher",
+    "url": "https://metacpan.org/release/SUPER",
+    "version": "1.20190531"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
